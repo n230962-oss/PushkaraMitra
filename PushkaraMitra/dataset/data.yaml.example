@@ -1,0 +1,11 @@
+# Rename this file to data.yaml after creating your labelled dataset.
+# Class labels must match the annotation class IDs exactly.
+path: ../your_dataset
+train: images/train
+val: images/val
+names:
+  0: pothole
+  1: garbage
+  2: waterlogging
+  3: damaged_streetlight
+  4: damaged_public_facility

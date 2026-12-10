@@ -1,0 +1,9 @@
+Flask>=3.0,<4.0
+Pillow>=10.0
+# Optional AI inference/training dependencies (install separately if needed):
+# ultralytics>=8.3
+# opencv-python>=4.9
+# Optional production server for Windows (instead of "python app.py"):
+# waitress>=3.0
+# Optional: needed only for 'python app.py --https' (temporary self-signed certificate):
+# cryptography>=42
